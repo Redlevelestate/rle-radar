@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-11-30",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (3)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (1)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Más de seis millones de viviendas necesitan mejoras de eficiencia, pero las ayudas públicas no llegan",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El coste frena al 76% de los propietarios, más de la mitad desconoce las ayudas y solo 1 de cada 10 rehabilitaciones llega a recibirlas, según el Oreve. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate Ne",
+   "url": "https://brainsre.news/mejoras-eficiencia-vivienda-ayudas-publicas-oreve/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vender un hotel por habitaciones en Madrid: oportunidad de inversión",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Ignacio Echazarra (Araoz &#038; Rueda) analiza cómo el condohotel gana seguridad jurídica como alternativa a la financiación institucional hotelera. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/condohotel-dgsjfp-division-hotel-fincas/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Getafe: cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Una vivienda en Getafe cuesta de media unos 329.000 euros y alquilarla, unos 1.300 euros al mes. Precios, obra nueva y cómo es vivir en el municipio. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/vivir-getafe-precios/",
+   "fecha": "2026-11-29"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Castilla y León licita una instalación fotovoltaica de 115 kW para una residencia de Segovia",
+   "resumen": "El Ente Regional de la Energía de Castilla y León ha publicado una licitación para la ejecución de una instalación fotovoltaica para autoconsumo de 115 kW en la Residencia Asistida de Segovia, de acuerdo con el proyecto aprobado. El contrato cuenta con un presupuesto base de licitación de 233.913 euros y un plazo de ejecución de cinco meses.",
+   "url": "https://www.pv-magazine.es/2026/11/30/castilla-y-leon-licita-una-instalacion-fotovoltaica-de-115-kw-para-una-residencia-de-segovia/",
+   "fecha": "2026-11-30"
+  }
+ ]
+}
