@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-12-01",
+ "estado": "ok",
+ "paginas": 3,
+ "entradas_leidas": 1179,
+ "filas": [
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Obra de edificación adjudicada",
+   "prioridad": "B",
+   "empresa": "ECO STEEL PROYECTOS ESTRUCTURAS Y CONSTRUCCIONES SLU",
+   "nif": "B76564897",
+   "objeto": "Trabajos de rehabilitación en cubiertas y cerramientos en dos naves existentes para la obra de “Terminación y puesta en marcha de la Planta de Compostaje y de la Planta de Clasificación del Complejo Ambiental de Zurita”, T.M. de Puerto del Rosario, isla de Fuerteventura.",
+   "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+   "lugar": "Fuerteventura",
+   "importe_licitacion": 1942169.01,
+   "importe_adjudicacion": 1627206.01,
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nd7ObwvVrwpxseVhcqrkhw%3D%3D",
+   "clave": "ECO STEEL PROYECTOS ESTRUCTURAS Y CONSTRUCCIONES"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Suelo público adjudicado",
+   "prioridad": "A",
+   "empresa": "CLEMENT, S.A.",
+   "nif": "A28283067",
+   "objeto": "Enajenación a título oneroso de 9 lotes de parcelas de uso residencial libre en tipología de vivienda unifamiliar en el Distrito de Fuencarral-El Pardo.",
+   "organo": "Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid",
+   "lugar": "Madrid",
+   "importe_licitacion": 7341927.36,
+   "importe_adjudicacion": 0.0,
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=biKNEdnXRao%2B1TMyIiZmzw%3D%3D",
+   "clave": "CLEMENT"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Obra de edificación adjudicada",
+   "prioridad": "B",
+   "empresa": "GRULOP 21 S.L.",
+   "nif": "B19510361",
+   "objeto": "Obra de rehabilitación del ámbito de actuación de los antiguos Depósitos de Tabaco de Cádiz, (almacenes 2 y 5 parcialmente), como espacio de innovación social, (etapa 2), dentro de la linea 1 del programa de impulso a la rehabilitación de edificios públicos (PIREP) del \"plan de Recuperación, Transformación y Resiliencia\" - financiado por la Unión Europea - NextGeneration EU",
+   "organo": "Junta de Gobierno del Ayuntamiento de Cádiz",
+   "lugar": "Cádiz",
+   "importe_licitacion": 3456836.0,
+   "importe_adjudicacion": 2980829.68,
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PEbTJ4JX7QM%2FbjW6njtWLw%3D%3D",
+   "clave": "GRULOP 21"
+  }
+ ]
+}

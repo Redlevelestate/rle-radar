@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-01",
+ "estado": "ok",
+ "anuncios": 2,
+ "filas": [
+  {
+   "fecha": "2026-12-01",
+   "id_boe": "BOE-B-2026-39757",
+   "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Extremadura, por el que se somete a información pública la Solicitud de Autorización Administrativa Previa, y la Solicitud de Autorización Administrativa de Construcción, del proyecto de los módulos de almacenamiento con baterías Encinar I, Los Naipes y Los Naipes II, de 21,245 MW de potencia instalada cada uno y su infraestructura de evacuación, en la provincia de Badajoz. Expediente Pfot-ALM-100 AC.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica, Almacenamiento/BESS",
+   "potencia": "21,245 MW",
+   "provincia": "Extremadura",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39757",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-01",
+   "id_boe": "BOE-B-2026-39783",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Sevilla por el que se somete a información pública, la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de Módulo de Almacenamiento de Energía por baterías \"BESS Rey I Solar\" de 26,34 MW de potencia instalada, para su hibridación con la planta solar fotovoltaica existente \"Rey I Solar\", en el término municipal de Carmona. PFOT-137-ALM.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica, Almacenamiento/BESS",
+   "potencia": "26,34 MW",
+   "provincia": "Sevilla",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39783",
+   "clave": ""
+  }
+ ]
+}

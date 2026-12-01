@@ -1,0 +1,114 @@
+{
+ "fecha": "2026-12-01",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (7)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (7)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Madrid Nuevo Norte da un paso adelante: aprobada la Junta de Compensación Malmea-San Roque-Tres Olivos",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El proyecto contempla un ámbito de más de 1.029.000 m², con una edificabilidad de 965.321 m² destinada a usos residenciales y oficinas. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/madrid-nuevo-norte-aprobada-junta-compensacion/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Móstoles: cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Una vivienda en Móstoles cuesta de media unos 309.000 euros y alquilarla, unos 1.250 euros al mes. Precios, obra nueva y cómo es vivir en el municipio. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate New",
+   "url": "https://brainsre.news/vivir-mostoles-precios/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Vallehermoso (Chamberí): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Vallehermoso, en Chamberí, cuesta de media algo más de 1 millón de euros y alquilarlo, unos 2.272 euros al mes. Precios, evolución y cómo es vivir junto al parque de Santander. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y ",
+   "url": "https://brainsre.news/vivir-barrio-vallehermoso-madrid/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Accor compra por 1.600 millones el 44,3% de Ennismore, propietaria de marcas como The Hoxton y Faena",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación se completará en tres fases y permitirá al grupo francés hacerse con el control total de una cartera que reúne cerca de 200 hoteles. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/accor-compra-por-1600-millones-44-3-ennismore/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "AT Capital y Layetana Living impulsan una promoción de 322 viviendas en Bilbao con una inversión de 125 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El proyecto residencial, cuya comercialización acaba de comenzar, contará con dos edificios de hasta 16 plantas y las obras arrancarán en 2027. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/at-capital-layetana-promocion-322-viviendas-bilbao/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Resumen mensual inmobiliario: así cierra noviembre de 2026 en el real estate español",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Las noticias y transacciones más destacadas de noviembre de 2026 en el real estate español: residencial, hoteles, oficinas, logística, retail y activos alternativos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains R",
+   "url": "https://brainsre.news/resumen-mensual-noticias-inmobiliarias-2026/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Cómo quedará la vivienda con el nuevo Gobierno del 29-N si se cumplen las promesas",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News PP y Vox coinciden en derogar la Ley de Vivienda y bajar impuestos a la compra, pero difieren en el IVA, la okupación y la prioridad nacional. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/como-quedara-vivienda-nuevo-gobierno-29n/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Aena licita la electrificación de 7,75 MW de los autobuses lanzadera de Barajas",
+   "resumen": "Aena ha publicado la licitación de las obras de electrificación del servicio de transporte del Aeropuerto Adolfo Suárez Madrid-Barajas, con un presupuesto total de 6,77 millones de euros y un plazo de ejecución de nueve meses. El 11 de diciembre es la fecha límite para la presentación de ofertas.",
+   "url": "https://www.pv-magazine.es/2026/12/01/aena-licita-la-electrificacion-de-775-mw-de-los-autobuses-lanzadera-de-barajas/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "España mantiene altos ingresos para los BESS, con 458.000 euros/MW/año en octubre",
+   "resumen": "Clean Horizon sitúa en 458.000 euros/MW/año los ingresos de un BESS de dos horas en España durante octubre, un 19% menos que en septiembre, pero todavía entre los niveles más elevados de los mercados europeos analizados. La caída se debió principalmente a menores precios de capacidad en aFRR y, en menor medida, a una reducción de los spreads accesibles en el mercado diario.",
+   "url": "https://www.pv-magazine.es/2026/11/30/espana-mantiene-altos-ingresos-para-los-bess-con-458-000-euros-mw-ano-en-octubre/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El MITECO destina 10 millones a impulsar las comunidades energéticas",
+   "resumen": "El MITECO prepara 10 millones de euros para financiar Oficinas de Transformación Comunitaria destinadas a apoyar la creación, gestión y crecimiento de comunidades energéticas. El programa CE Oficinas 2.0 amplía las actuaciones subvencionables para incluir formación, asesoramiento y soporte operativo.",
+   "url": "https://www.pv-magazine.es/2026/11/30/el-miteco-destina-10-millones-a-impulsar-las-comunidades-energeticas/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "MITECO prepara 200,4 millones para fabricar y desarrollar tecnologías estratégicas de cero emisiones",
+   "resumen": "El programa FEDER STEP-ZERO dará continuidad a RENOVAL, que ya movilizó 459 millones para 73 proyectos, y destinará 200,4 millones de euros a reforzar en España la fabricación y el desarrollo tecnológico de equipos y componentes para renovables, hidrógeno, almacenamiento, redes eléctricas, gestión de la demanda y bombas de calor.",
+   "url": "https://www.pv-magazine.es/2026/11/30/miteco-prepara-2004-millones-para-fabricar-y-desarrollar-tecnologias-estrategicas-de-cero-emisiones/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "BOE: tres proyectos renovables con 47 MW FV, 100 MW BESS y 36 MW de hibridación durante la cuarta semana de noviembre",
+   "resumen": "El Boletín Oficial del Estado ha publicado en la cuarta semana de noviembre tres proyectos renovables, entre los que destacan un proyecto de almacenamiento BESS de 100 MW, para su hibridación con la CTCC Castelnou, de 790,68 MW y una planta fotovoltaica 152,25 MW, en la provincia de Teruel.",
+   "url": "https://www.pv-magazine.es/2026/11/30/boe-tres-proyectos-renovables-con-47-mw-fv-100-mw-bess-y-36-mw-de-hibridacion-durante-la-cuarta-semana-de-noviembre/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Portugal licita 300 MVA de capacidad de red para renovables con almacenamiento colocalizado",
+   "resumen": "Portugal licita hasta 300 MVA de capacidad de inyección para proyectos renovables con almacenamiento colocalizado. Los proyectos deberán incorporar baterías con una potencia mínima equivalente al 20% de la capacidad adjudicada y una duración mínima de cuatro horas.",
+   "url": "https://www.pv-magazine.es/2026/11/30/portugal-licita-300-mva-de-capacidad-de-red-para-renovables-con-almacenamiento-colocalizado/",
+   "fecha": "2026-11-30"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Navarra autoriza en Caparroso una planta para reciclar 15.000 t/año de baterías de litio",
+   "resumen": "El Gobierno de Navarra ha concedido a BeeCycle Reuse &#38; Recycling la autorización ambiental integrada para una planta de reciclaje de baterías de ion-litio de 2.286 kW de potencia instalada y 9.187 m² de superficie construida que recuperará materiales críticos como litio, níquel, cobalto y manganeso. La planta tratará 13.000 toneladas anuales de packs módulos y celdas, además de otras 2.000 ton",
+   "url": "https://www.pv-magazine.es/2026/11/30/navarra-autoriza-en-caparroso-una-planta-para-reciclar-15-000-t-ano-de-baterias-de-litio/",
+   "fecha": "2026-11-30"
+  }
+ ]
+}
