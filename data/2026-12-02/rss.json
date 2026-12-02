@@ -1,0 +1,135 @@
+{
+ "fecha": "2026-12-02",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (8)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (9)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Aubamar Hotels adquiere el Occidental Playa de Palma (Mallorca), de 275 habitaciones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La cadena incorpora el establecimiento de cuatro estrellas y mantendrá la actividad durante todo 2027 bajo la marca Pabisa Playa de Palma. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/aubamar-hotels-adquiere-occidental-playa-palma/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Alcorcón: cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Una vivienda en Alcorcón cuesta de media unos 317.000 euros y alquilarla, unos 1.300 euros al mes. Precios, obra nueva y cómo es vivir en el municipio. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate New",
+   "url": "https://brainsre.news/vivir-alcorcon-precios/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vega de Campanillas (Málaga): viviendas, fases y plazos (2026)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Vega de Campanillas, en Málaga: 7.339 viviendas previstas, 4.140 protegidas, en la vega del río Campanillas. Delimitación, inundabilidad, plan parcial y plazos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real E",
+   "url": "https://brainsre.news/vega-campanillas-malaga/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Almagro (Chamberí): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Almagro, en Chamberí, cuesta de media unos 2,24 millones de euros y alquilarlo, unos 3.481 euros al mes. Precios, evolución y cómo es vivir en el barrio de los palacetes junto a la Castellana. Artículo publicado originalmente en Brains Real Estate News - Noticias ",
+   "url": "https://brainsre.news/vivir-barrio-almagro-madrid/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Bilva AG Capital vende el parque comercial Entrenasas en Dos Hermanas (Sevilla) al REIT belga Ascencio",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Se cierra el traspasa de un recinto de 22.500 metros cuadrados, que fue elegido mejor parque comercial de España en los Premios AECC 2026. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/bilva-ag-capital-vende-parque-comercial-entrenasas/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El patrimonio inmobiliario de Pedro Sánchez tras dejar la Moncloa: dos pisos, una hipoteca y 6.622 euros en alquileres",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El líder socialista declara también dos plazas de garaje en Madrid y más de 200.000 euros en un plan de pensiones y un fondo de inversión. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/patrimonio-inmobiliario-pedro-sanchez-moncloa/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Marbella Arena invertirá 24 millones en un hotel y una residencia",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La gestora de Marbella Arena destinará 24 millones a un hotel boutique de 40 habitaciones y a una residencia de más de 100 plazas en Puerto Banús Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/marbella-arena-hotel-boutique-residencia-estudiantes/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La plataforma inmobiliaria global de Ardian capta 2.330 millones a través de diferentes estrategias de inversión",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Duplica con creces el tamaño de su anterior fondo insignia europeo y amplía su presencia en segmentos como las residencias de estudiantes. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/plataforma-inmobiliaria-global-ardian-2330-millones/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Almería licita el mantenimiento de 2,57 MWp de autoconsumo repartidos en 313 instalaciones municipales",
+   "resumen": "La Diputación Provincial de Almería ha licitado un contrato de 769.999 euros para gestionar el mantenimiento integral de 313 instalaciones fotovoltaicas desplegadas en 55 municipios dentro del programa DUS 5000. El adjudicatario asumirá tareas de monitorización avanzada, inspección técnica y reparación de equipos durante un año.",
+   "url": "https://www.pv-magazine.es/2026/12/02/almeria-licita-el-mantenimiento-de-257-mwp-de-autoconsumo-repartidos-en-313-instalaciones-municipales/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El permiso para construir baterías llega de la mano de la fotovoltaica: 20 de 21 proyectos en noviembre",
+   "resumen": "Los boletines oficiales publicaron en noviembre la autorización de construcción de 21 proyectos con baterías, frente a 16 en octubre. Solo uno es almacenamiento independiente, y 17 salieron en boletines autonómicos, no en el BOE.",
+   "url": "https://www.pv-magazine.es/2026/12/02/el-permiso-para-construir-baterias-llega-de-la-mano-de-la-fotovoltaica-20-de-21-proyectos-en-noviembre/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "EDP pone en marcha en Portugal 89 MW híbridos de hidráulica y fotovoltaica",
+   "resumen": "El complejo de Pracana integra una central hidroeléctrica de 41 MW, operativa desde 1951, y una nueva planta fotovoltaica de 48 MW con unos 90.000 módulos. El proyecto comparte infraestructura y capacidad de conexión a la red y alcanza una generación renovable estimada de 140 GWh anuales.",
+   "url": "https://www.pv-magazine.es/2026/12/01/edp-pone-en-marcha-en-portugal-89-mw-hibridos-de-hidraulica-y-fotovoltaica/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La instalación del día: ampliación fotovoltaica de 305 kWp con 522 kWh de baterías en una industria de Ripoll",
+   "resumen": "Matrix ha ampliado su planta de autoconsumo fotovoltaico con 80,6 kWp adicionales y 522 kWh de almacenamiento, en un proyecto ejecutado por Elektrosol. Según las estimaciones de la empresa, durante los primeros 41 días de operación, el sistema registró 20,76 MWh de carga y 19,20 MWh de descarga donde las ganancias acumuladas alcanzaron 7.740 euros.",
+   "url": "https://www.pv-magazine.es/2026/12/01/la-instalacion-del-dia-ampliacion-fotovoltaica-de-305-kwp-con-522-kwh-de-baterias-en-una-industria-de-ripoll/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Listado de las 27 ofertas de empleo en fotovoltaica y BESS publicadas en noviembre",
+   "resumen": "Las empresas del sector publicaron en noviembre nuevas vacantes en España vinculadas a ingeniería, operación y mantenimiento, almacenamiento, construcción, gestión y desarrollo comercial. La selección reúne 27 posiciones, con especial peso de los perfiles técnicos y de gestión.",
+   "url": "https://www.pv-magazine.es/2026/12/01/listado-de-las-27-ofertas-de-empleo-en-fotovoltaica-y-bess-publicadas-en-noviembre/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Más de 500 MW/ 960 MWh BESS en los boletines oficiales de los últimos 10 días",
+   "resumen": "Los boletines oficiales publicados entre el 21 y el 30 de noviembre recogen nuevos proyectos de almacenamiento con baterías, tanto independientes como hibridados con plantas renovables. Los expedientes incluyen sistemas de hasta 100 MW y 401 MWh de capacidad, distribuidos entre Aragón, Castilla y León, Castilla-La Mancha, Cataluña y Teruel.",
+   "url": "https://www.pv-magazine.es/2026/12/01/mas-de-500-mw-960-mwh-bess-en-los-boletines-oficiales-de-los-ultimos-10-dias/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Proponen integrar baterías en los módulos para limitar la expansión de la red",
+   "resumen": "El almacenamiento debería crecer al mismo ritmo que la fotovoltaica y ubicarse allí donde se instalan los paneles, idealmente dentro de los propios módulos, para evitar que el refuerzo de las redes se convierta en el principal freno a la expansión fotovoltaica, según investigadores del Forschungszentrum Jülich y de la Universidad Técnica de Berlín.",
+   "url": "https://www.pv-magazine.es/2026/12/01/proponen-integrar-baterias-en-los-modulos-para-limitar-la-expansion-de-la-red/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Michelin activa 4,3 MWp fotovoltaicos y un sistema BESS de 6,25 MWh en su centro de Níjar",
+   "resumen": "Michelin España Portugal tramita la construcción de una nueva planta fotovoltaica de 1.267,28 kWp y un sistema de almacenamiento de 4,39 MW y 6,25 MWh en su Centro de Experiencias de Almería, situado en el término municipal de Níjar. La actuación elevará hasta 4,33 MWp la potencia fotovoltaica del complejo, que ya dispone de una instalación de autoconsumo sobre cubierta de 3,06 MWp. El Ayuntamient",
+   "url": "https://www.pv-magazine.es/2026/12/01/michelin-activa-43-mwp-fotovoltaicos-y-un-sistema-bess-de-625-mwh-en-su-centro-de-nijar/",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Aena licita la electrificación de 7,75 MW para los autobuses lanzadera de Barajas",
+   "resumen": "Aena ha publicado la licitación de las obras de electrificación del servicio de transporte del Aeropuerto Adolfo Suárez Madrid-Barajas, con un presupuesto total de 6,77 millones de euros y un plazo de ejecución de nueve meses. El 11 de diciembre es la fecha límite para la presentación de ofertas.",
+   "url": "https://www.pv-magazine.es/2026/12/01/aena-licita-la-electrificacion-de-775-mw-de-los-autobuses-lanzadera-de-barajas/",
+   "fecha": "2026-12-01"
+  }
+ ]
+}

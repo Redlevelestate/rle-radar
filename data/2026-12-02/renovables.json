@@ -1,0 +1,55 @@
+{
+ "fecha": "2026-12-02",
+ "estado": "ok",
+ "anuncios": 4,
+ "filas": [
+  {
+   "fecha": "2026-12-02",
+   "id_boe": "BOE-B-2026-39859",
+   "titulo": "Resolución de la Delegación del Gobierno en Aragón por la que se convoca el levantamiento de actas previas a la ocupación de las fincas afectadas por el proyecto PEol-253, que comprende la línea eléctrica a 400kV para la evacuación de la instalación eólica Cabezuelas, en los términos municipales de Bordalba, Embid de Ariza, Bubierca, Castejón de las Armas, Ateca y Terrer en la provincia de Zaragoza.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Eólica",
+   "potencia": "60 MW",
+   "provincia": "Aragón",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39859",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-02",
+   "id_boe": "BOE-B-2026-39860",
+   "titulo": "Resolución de la Delegación Territorial en Sevilla de Economía, Hacienda, Fondos Europeos y de Universidad, Industria, Energía e Innovación, por el que se concede a favor de la mercantil Verde Solar IFV22, S.L., Autorización Administrativa Previa y de Construcción, así como la Declaración en Concreto de Utilidad Pública relativa a la Infraestructura de Evacuación denominada \"Línea Subterránea de Media Tensión 15 kV ISLA SOLAR FV5\", ubicada en el término municipal de Isla Mayor (Sevilla).",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica",
+   "potencia": "2,50 MW",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39860",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-02",
+   "id_boe": "BOE-B-2026-39861",
+   "titulo": "Resolución de la Delegación del Gobierno en Andalucía por la que se convoca el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por para la instalación fotovoltaica \"PFV Volateo Solar\", de 138,23 MW de potencia instalada, y su infraestructura de evacuación, ubicados en los términos municipales de Antequera, Campillos, Valle de Abdalajís y Álora, en la provincia de Málaga. (PFot-188).",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica",
+   "potencia": "138,23 MW",
+   "provincia": "Andalucía",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39861",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-02",
+   "id_boe": "BOE-B-2026-39879",
+   "titulo": "Anuncio de la Dirección General de Energía de la Consejería de Transición Ecológica y Energía del Gobierno de Canarias sobre la concesión a Iberdrola Renovables Canarias, S.A.U., de Autorización Administrativa y Declaración, en concreto, de Utilidad Pública de la \"Planta Fotovoltaica La Estrella\" de 4,576 MW, en el término municipal de Arona, isla de Tenerife. Expediente ER224785.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica",
+   "potencia": "4,576 MW",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39879",
+   "clave": ""
+  }
+ ]
+}
