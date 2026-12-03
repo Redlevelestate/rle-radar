@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-03",
+ "estado": "ok",
+ "anuncios": 2,
+ "filas": [
+  {
+   "fecha": "2026-12-03",
+   "id_boe": "BOE-B-2026-39955",
+   "titulo": "Anuncio de la Autoridad Portuaria de la Bahía de Cádiz por el que se somete a información pública la Modificación Sustancial de la concesión administrativa titularidad de la mercantil Pongar Capital, S.L., con destino a la \"ocupación de una parcela de terrenos de 8.254 m² en el muelle Oeste de Cabezuela - Puerto Real, zona de servicio del Puerto de la Bahía de Cádiz, situada a 55 m del cantil de muelle Oeste (bolardos n.º 5 a 10), (parcela catastral 6758116QA4465N), con destino a la \"Construcció",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Almacenamiento/BESS",
+   "potencia": "",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39955",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-03",
+   "id_boe": "BOE-B-2026-39957",
+   "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por las modificaciones en la línea subterránea 132 kV SET Martínez Montes – SET Tordesillas Renovables, que forma parte de la planta fotovoltaica El Espino, de 50,10 MW, en el término municipal de Tordesillas, en la provincia de Valladolid.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica",
+   "potencia": "50,10 MW",
+   "provincia": "Castilla y León",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39957",
+   "clave": ""
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "fecha": "2026-12-03",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (9)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (8)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Fuenlabrada: cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Una vivienda en Fuenlabrada cuesta de media unos 274.000 euros y alquilarla, unos 1.100 euros al mes. Precios, obra nueva y cómo es vivir en el municipio. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate ",
+   "url": "https://brainsre.news/vivir-fuenlabrada-precios/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Ibiza (Retiro): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en el barrio de Ibiza, en Retiro, cuesta de media unos 1,25 millones de euros y alquilarlo, unos 2.600 euros al mes. Precios, evolución y cómo es vivir junto al parque del Retiro. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y ",
+   "url": "https://brainsre.news/vivir-barrio-ibiza-madrid/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La incertidumbre del decreto de vivienda bloquea 5.500 millones en inversiones inmobiliarias",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La nueva regulación ha dejado en suspenso 16 operaciones de compraventa que afectan a 19.200 viviendas, mientras el sector espera cambios. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/incertidumbre-decreto-vivienda-bloquea-5500-millones/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "InmoCaixa adquiere un edificio de oficinas en Madrid por 100 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La sociedad del grupo Criteria se hace con el inmueble InMadrid, situado en el distrito de Salamanca y ocupado por Julius Baer y Livensa. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inmocaixa-adquiere-oficinas-madrid-100-millones/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Orisha compra Shebel y se hace con Prinex, el ERP de las promotoras",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El grupo europeo Orisha pasa a ser socio único de Shebel, la sociedad que desarrolla Prinex, según recoge el BORME del 30 de noviembre Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/orisha-compra-shebel-prinex-erp-promotoras/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Pontegadea negocia comprar One Goetheplaza en Fráncfort por 280 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Amancio Ortega negocia con Luwin la compra de un complejo de lujo en Fráncfort que llevaría sus compras fuera de España entre junio y noviembre por encima de los 2.700 millones Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda",
+   "url": "https://brainsre.news/pontegadea-one-goetheplaza-francfort-280-millones/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Culmia inicia la segunda fase de Cala Swing Mijas (Málaga), una promoción de 84 viviendas",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El complejo residencial, que alcanza los 155 hogares y una inversión de 63,7 millones en la Costa del Sol, supera ya el 50% de ventas. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/culmia-segunda-fase-cala-swing-mijas-84-viviendas/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La inversión en el sector Living en España crecerá un 18% en 2026",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News España liderará el atractivo europeo al captar 7.300 millones de euros en el mercado Living, según el último informe de EY-Parthenon. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inversion-sector-living-espana-crecera-18-2026/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Los Berrocales (Madrid) contará con un parque comercial de 50.000 metros cuadrados",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La Junta de Compensación vende una parcela de más de 91.000 m2 para la construcción de este espacio. En este barrio ya residen 250 vecinos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/los-berrocales-madrid-parque-comercial-50000-m2/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "TotalEnergies adquiere Enerparc",
+   "resumen": "TotalEnergies ha acordado adquirir 2 GW de plantas fotovoltaicas operativas, 5 GW de proyectos solares en desarrollo y el negocio de agregación y comercialización de energía del promotor alemán insolvente Enerparc. El acuerdo también incluye derechos exclusivos para adquirir otros 3 GW de activos fotovoltaicos en operación o en construcción.",
+   "url": "https://www.pv-magazine.es/2026/12/03/totalenergies-adquiere-enerparc/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Baywa re anuncia su independencia y cambio de nombre a Neo re",
+   "resumen": "Baywa re adoptará la marca Neo re el 1 de marzo de 2027, como parte de su proceso previsto de transición hacia la independencia. La compañía mantendrá su actividad centrada en el desarrollo de proyectos eólicos, solares y de almacenamiento mediante baterías, mientras que sus negocios de distribución solar y comercialización de energía continuarán operando bajo la marca Baywa re.",
+   "url": "https://www.pv-magazine.es/2026/12/03/baywa-re-anuncia-su-independencia-y-cambio-de-nombre-a-neo-re/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Alange licita la instalación fotovoltaica de 40 kW con baterías de 80 kWh en el pabellón municipal",
+   "resumen": "El Ayuntamiento de Alange ha publicado la licitación para la instalación fotovoltaica de autoconsumo colectivo con acumulación en el pabellón municipal, un proyecto financiado por la Diputación Provincial de Badajoz. El contrato cuenta con un presupuesto de 130.595 euros y un plazo de ejecución de 56 días.",
+   "url": "https://www.pv-magazine.es/2026/12/03/alange-licita-la-instalacion-fotovoltaica-de-40-kw-con-baterias-de-80-kwh-en-el-pabellon-municipal/",
+   "fecha": "2026-12-03"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Una cooperativa de Olmedo proyecta una planta fotovoltaica flotante de 3,71 MWp con un BESS de 2,23 MWh",
+   "resumen": "El Ayuntamiento de Olmedo ha sometido a información pública la solicitud de autorización de uso excepcional de suelo rústico y licencia urbanística presentada por ACOR S. Coop. para desarrollar una planta fotovoltaica flotante de autoconsumo sin excedentes y un sistema de almacenamiento energético destinada a su Planta de Tratamiento de Aceites y Oleaginosas (PTAO) de Olmedo. La cooperativa plante",
+   "url": "https://www.pv-magazine.es/2026/12/02/una-cooperativa-de-olmedo-proyecta-una-planta-fotovoltaica-flotante-de-371-mwp-con-un-bess-de-223-mwh/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El túnel Trabakua integra 40 kWp solares y un BESS de 107 kWh para gestionar su demanda",
+   "resumen": "La instalación fotovoltaica ha generado más de 16 MWh en sus primeros meses, y el sistema de almacenamiento ha suministrado más de 3 MWh. El proyecto incorpora además regulación del alumbrado mediante luminancímetros, que reduce la potencia instalada de 62 a 28,13 kW.",
+   "url": "https://www.pv-magazine.es/2026/12/02/el-tunel-trabakua-integra-40-kwp-solares-y-un-bess-de-107-kwh-para-gestionar-su-demanda/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Avanzan tres proyectos de hidrógeno verde y metanol en Arcos de la Frontera",
+   "resumen": "La Junta de Andalucía inicia la información pública de una solicitud para producir y suministrar aguas regeneradas desde la EDAR de Arcos de la Frontera, con un volumen previsto de 1,45 millones de m³ anuales. El expediente incluye como destinatarios proyectos como SolWinHy, Zorrilla H₂ y H2 El Peral.",
+   "url": "https://www.pv-magazine.es/2026/12/02/avanzan-tres-proyectos-de-hidrogeno-verde-y-metanol-en-arcos-de-la-frontera/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Almería licita el mantenimiento de 2,57 MWp de autoconsumo repartidos en 313 instalaciones municipales",
+   "resumen": "La Diputación Provincial de Almería ha licitado un contrato de 769.999 euros para gestionar el mantenimiento integral de 313 instalaciones fotovoltaicas desplegadas en 55 municipios dentro del programa DUS 5000. El adjudicatario asumirá tareas de monitorización avanzada, inspección técnica y reparación de equipos durante un año.",
+   "url": "https://www.pv-magazine.es/2026/12/02/almeria-licita-el-mantenimiento-de-257-mwp-de-autoconsumo-repartidos-en-313-instalaciones-municipales/",
+   "fecha": "2026-12-02"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El permiso para construir baterías llega de la mano de la fotovoltaica: 20 de 21 proyectos en noviembre",
+   "resumen": "Los boletines oficiales publicaron en noviembre la autorización de construcción de 21 proyectos con baterías, frente a 16 en octubre. Solo uno es almacenamiento independiente, y 17 salieron en boletines autonómicos, no en el BOE.",
+   "url": "https://www.pv-magazine.es/2026/12/02/el-permiso-para-construir-baterias-llega-de-la-mano-de-la-fotovoltaica-20-de-21-proyectos-en-noviembre/",
+   "fecha": "2026-12-02"
+  }
+ ]
+}
