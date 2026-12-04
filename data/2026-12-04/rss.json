@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-04",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (8)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (10)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Alquiler Seguro Asset Market Socimi compra dos viviendas y un garaje por 252.500 euros",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La compañía incorpora tres nuevos inmuebles a su cartera tras realizar estas adquisiciones en Murcia y Castellón durante el mes de noviembre. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/alquiler-seguro-compra-dos-viviendas-garaje-252500-e/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El Gobierno Vasco da luz verde a la compra de las 510 viviendas protegidas de Benta Berri (San Sebastián)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación, que se formalizará ante notario el próximo 15 de diciembre, permitirá incorporar los inmuebles al patrimonio público. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/gobierno-vasco-compra-510-viviendas-benta-berri/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Los bisnietos de Franco venden los seis pisos de lujo del edificio Hermanos Bécquer (Madrid)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El inmueble se ha transformado en seis viviendas de 800 metros cuadrados que ya tienen propietario tras una reforma de varios años. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/los-franco-venden-seis-pisos-hermanos-becquer/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Los deberes que se le plantean al nuevo Gobierno en Construcción e Inmobiliario, según EY",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La firma propone reducir el déficit de vivienda con incentivos fiscales, más suelo y construcción industrializada, y pide inversión plurianual en obra pública. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Es",
+   "url": "https://brainsre.news/deberes-nuevo-gobierno-construccion-inmobiliario-ey/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Torrejón de Ardoz: cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Una vivienda en Torrejón de Ardoz cuesta de media unos 328.000 euros y alquilarla, unos 1.250 euros al mes. Precios, obra nueva y cómo es vivir en el municipio. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real E",
+   "url": "https://brainsre.news/vivir-torrejon-de-ardoz-precios/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La Hoya (Torrevieja): viviendas, fases y plazos (2026)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La Hoya, el sector 20 de Torrevieja: unas 7.490 viviendas entre las lagunas, 240 construidas y 238 en obra. Lagoons Village, vivienda protegida, licencias y plazos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Re",
+   "url": "https://brainsre.news/la-hoya-torrevieja/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Niño Jesús (Retiro): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Niño Jesús, en Retiro, cuesta de media unos 1,18 millones de euros y alquilarlo, unos 2.421 euros al mes. Precios, evolución y cómo es vivir junto al Retiro y el hospital infantil. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliaria",
+   "url": "https://brainsre.news/vivir-barrio-nino-jesus-madrid/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Marq Logistics España incorpora a Álvaro de la Torre como responsable comercial y de desarrollo de negocio",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Se suma a la compañía para impulsar su estrategia de crecimiento, identificar nuevas oportunidades y reforzar su presencia en el sector logístico. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/marq-logistics-espana-incorpora-alvaro-de-la-torre/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El Gobierno reserva 560,15 MW de capacidad de acceso para nuevos proyectos de demanda en 21 nudos",
+   "resumen": "La Secretaría de Estado de Energía ha reservado 560,15 MW de capacidad de acceso para nuevos proyectos prioritarios de demanda en 21 nudos de las redes de transporte y distribución, tras las renuncias a permisos de acceso y conexión previstas en el Real Decreto-ley 7/2026.",
+   "url": "https://www.pv-magazine.es/2026/12/04/el-gobierno-reserva-56015-mw-de-capacidad-de-acceso-para-nuevos-proyectos-de-demanda-en-21-nudos/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Meta avanza en la construcción de su campus de centros de datos de 152 MW IT en Talavera",
+   "resumen": "La Junta de Castilla-La Mancha ha convocado para enero de 2027 el levantamiento de actas previas a la ocupación de los terrenos afectados por el proyecto de Zarza Networks, que contempla dos edificios de procesamiento de datos y una subestación eléctrica con 480 MVA, con un presupuesto total estimado de 750 millones de euros.",
+   "url": "https://www.pv-magazine.es/2026/12/04/meta-avanza-en-la-construccion-de-su-campus-de-centros-de-datos-de-152-mw-it-en-talavera/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Anuncios de empresas: Zelestra, Ib vogt, Acciona y CIP",
+   "resumen": "Zelestra capta 695 millones de euros para tres plantas solares en Texas, Ib vogt vende su negocio renovable en Australia, Acciona construirá una planta solar de 257 MW en Perú y CIP cierra la financiación de un proyecto solar y BESS de 864 MWp en México.",
+   "url": "https://www.pv-magazine.es/2026/12/04/anuncios-de-empresas-zelestra-ib-vogt-acciona-y-cip/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Anuncios de almacenamiento: Statkraft, FRV y Zelestra",
+   "resumen": "Statkraft ha iniciado en Cáceres la construcción de un BESS de 23,87 MW/47,74 MWh, mientras FRV ha vendido dos proyectos en Italia que suman 381,5 MW y Zelestra ha firmado un acuerdo de tolling de ocho años para un sistema de 175 MW/700 MWh.",
+   "url": "https://www.pv-magazine.es/2026/12/04/anuncios-de-almacenamiento-statkraft-frv-y-zelestra/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "HUAWEI lanza Luterra S2 en Europa",
+   "resumen": "Luterra S2 utiliza módulos de batería de 5 y 7 kWh con tecnología LFP y una capacidad nominal de 318 Ah. El sistema de 7 kWh pesa 57 kg y proporciona 6,9 kWh de energía útil, mientras que el sistema de 5 kWh pesa 46 kg y proporciona 4,9 kWh. La batería ocupa 0,15 m² de superficie en el suelo y 0,69 m² de superficie en la pared.",
+   "url": "https://www.pv-magazine.es/2026/12/04/huawei-lanza-luterra-s2-en-europa/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Vilanova i la Geltrú pone en marcha un autoconsumo fotovoltaico de 80 kW en un centro asistencial",
+   "resumen": "La instalación, adjudicada a Solit Energia por 88.453 euros, cuenta con 136 módulos de 590 Wp y permitirá reducir entre 15.000 y 20.000 euros anuales la factura eléctrica del centro asistencial AISSA, según las estimaciones del ayuntamiento.",
+   "url": "https://www.pv-magazine.es/2026/12/04/vilanova-i-la-geltru-pone-en-marcha-un-autoconsumo-fotovoltaico-de-80-kw-en-un-centro-asistencial/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Re-Twin desarrolla un gemelo digital para simular los ingresos de cada BESS",
+   "resumen": "Re-Twin Energy ha desarrollado un gemelo digital basado en IA que simula la operación de cada BESS en intervalos de 15 minutos y estima sus ingresos según el emplazamiento, la conexión a red, los precios eléctricos y la regulación aplicable. La startup alemana ya ha simulado más de 2.000 proyectos de baterías.",
+   "url": "https://www.pv-magazine.es/2026/12/04/re-twin-desarrolla-un-gemelo-digital-para-simular-los-ingresos-de-cada-bess/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Qué determina el valor de un proyecto renovable más allá del CAPEX",
+   "resumen": "En un mercado europeo marcado por las restricciones de red y la volatilidad de los precios eléctricos, la rentabilidad de una planta renovable depende de mucho más que de la inversión inicial. El rendimiento, la fiabilidad y la flexibilidad condicionan su valor durante décadas.",
+   "url": "https://www.pv-magazine.es/2026/12/04/que-determina-el-valor-de-un-proyecto-renovable-mas-alla-del-capex/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Infraestruturas de Portugal licita por 10 millones de euros un parque fotovoltaico de hasta 9 MWp en Entroncamento",
+   "resumen": "El contrato incluye la ampliación de la subestación de tracción ferroviaria, la construcción de las instalaciones solares en dos áreas y cinco años de mantenimiento. El presupuesto reserva 9,245 millones de euros para las obras. La planta incorporaría almacenamiento en baterías y alcanzaría una generación estimada de 8 GWh anuales.",
+   "url": "https://www.pv-magazine.es/2026/12/04/infraestruturas-de-portugal-licita-por-10-millones-de-euros-un-parque-fotovoltaico-de-hasta-9-mwp-en-entroncamento/",
+   "fecha": "2026-12-04"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Aragón aprueba tres campus de centros de datos de Amazon con una inversión de 6.867 millones de euros",
+   "resumen": "El Gobierno autonómico aprueba inicialmente el PIGA promovido por Amazon Data Services Spain, que contempla 30 edificios de centros de datos en Huesca, San Mateo de Gállego y La Puebla de Híjar, con un consumo eléctrico anual conjunto estimado de 15.533 GWh. Su cartera nacional de proyectos renovables supera los 3,8 GW e incluye 100 instalaciones.",
+   "url": "https://www.pv-magazine.es/2026/12/03/aragon-aprueba-tres-campus-de-centros-de-datos-de-amazon-con-una-inversion-de-6-867-millones-de-euros/",
+   "fecha": "2026-12-03"
+  }
+ ]
+}

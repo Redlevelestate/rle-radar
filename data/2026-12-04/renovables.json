@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-04",
+ "estado": "ok",
+ "anuncios": 1,
+ "filas": [
+  {
+   "fecha": "2026-12-04",
+   "id_boe": "BOE-B-2026-40103",
+   "titulo": "Anuncio de la Dirección General de Energía por el cual se somete a información pública la solicitud de autorización administrativa y declaración, en concreto, de utilidad pública de la instalación denominada PFV Hibridación del P.E. Doramas, de 2,3 MW, en el término municipal de Agüimes, en la isla de Gran Canaria. Expediente ER250049.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica",
+   "potencia": "2,3 MW",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40103",
+   "clave": ""
+  }
+ ]
+}
