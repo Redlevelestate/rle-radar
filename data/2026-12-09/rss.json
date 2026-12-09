@@ -1,0 +1,114 @@
+{
+ "fecha": "2026-12-09",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (8)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (6)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Accor vende su participación en Essendi por 975 millones de euros",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Accor cierra la venta del 30,7% de Essendi a Blackstone y Colony IM. La operación alcanza hasta 975 millones de euros e incluye un pago inicial de 675 millones. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real E",
+   "url": "https://brainsre.news/accor-vende-participacion-essendi-975-millones/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El consorcio de Gregorio Jiménez logra 1.442 millones para comprar Burger King España",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La financiación permitirá cerrar la adquisición de la compañía a Cinven y sustituirá al crédito de 1.100 millones que tenía hasta ahora. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/gregorio-jimenez-1442-millones-comprar-burger-king/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Culmia y Patron Capital construirán 231 nuevas viviendas en Parc de l’Alba (Barcelona)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación permitirá elevar a 399 el número de viviendas que ambas compañías desarrollarán conjuntamente en Cerdanyola del Vallès. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/culmia-patron-capital-231-nuevas-viviendas-barcelona/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Hines obtiene un préstamo de más de 50 millones para desarrollar un parque logístico en Madrid",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La financiación, concedida por Fiera Real Estate, permitirá construir 18 naves industriales de alquiler en el ámbito de Los Ahijones, en Vicálvaro. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/hines-prestamo-50-millones-parque-logistico-madrid/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Orinoquia invertirá 22 millones en un complejo de 117 apartamentos de alquiler flexible en Tres Cantos (Madrid)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La compañía de Axel y Edric Capriles pone en marcha su primera apuesta por el alojamiento de corta y media estancia en Nuevo Tres Cantos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/orinoquia-22-millones-complejo-alquiler-flexible/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El Grupo Pemar compra por 12 millones la torre vigía de Cabo Roig (Alicante) y 13.000 m² de su entorno",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación incluye los activos inmobiliarios, comerciales y las sociedades vinculadas al puerto deportivo de Orihuela Costa, en Alicante. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/grupo-pemar-compra-12-millones-torre-vigia-cabo-roig/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Fuente del Berro (Salamanca): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Fuente del Berro, en Salamanca, cuesta de media unos 785.000 euros y alquilarlo, unos 1.864 euros al mes. Precios, evolución y cómo es vivir junto a la Quinta de la Fuente del Berro. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliar",
+   "url": "https://brainsre.news/vivir-barrio-fuente-del-berro-madrid/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Marbella impulsa un proyecto de 321 viviendas y un hotel de cinco estrellas con una inversión de 77 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El desarrollo de Arroyo Siete Revueltas contempla un establecimiento hotelero de lujo con 120 suites, 128 viviendas protegidas y un parque fluvial. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/marbella-proyecto-321-viviendas-hotel-5-estrellas/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Inauguran en Suiza una fachada fotovoltaica adaptativa de 115 kWp",
+   "resumen": "Keller Pressure ha instalado una fachada solar adaptativa de 115 kWp en su nueva planta de Winterthur, con 3.488 módulos monocristalinos back contact móviles y una superficie fotovoltaica de hasta 1.300 m².",
+   "url": "https://www.pv-magazine.es/2026/12/09/inauguran-en-suiza-una-fachada-fotovoltaica-adaptativa-de-115-kwp/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Dualsun, Trinasolar, JA y Solarwatt presentan nuevos módulos fotovoltaicos",
+   "resumen": "Dualsun, Trinasolar, JA Solar y Solarwatt han presentado nuevos módulos fotovoltaicos para el segmento residencial, con potencias de hasta 510 W y eficiencias de hasta el 25,5%, basados en tecnologías TopCon y back-contact y nuevas configuraciones de vidrio-vidrio y vidrio-film.",
+   "url": "https://www.pv-magazine.es/2026/12/09/dualsun-trinasolar-ja-y-solarwatt-presentan-nuevos-modulos-fotovoltaicos/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Los vecinos de Ávila deciden la ubicación del mobiliario urbano fotovoltaico en la plaza de Santa Ana",
+   "resumen": "El Ayuntamiento de Ávila instalará en 2027 un demostrador de mobiliario urbano fotovoltaico en la plaza de Santa Ana, cuya distribución podrán elegir los ciudadanos entre tres propuestas. Onyx explicó a pv magazine que el proyecto INCREASE ayudará a comparar el rendimiento de las tecnologías vidrio-vidrio y vidrio-aluminio.",
+   "url": "https://www.pv-magazine.es/2026/12/09/los-vecinos-de-avila-deciden-la-ubicacion-del-mobiliario-urbano-fotovoltaico-en-la-plaza-de-santa-ana/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Las renovables cubren el 53,8% del mix en España y el 66% del consumo en Portugal en noviembre",
+   "resumen": "La eólica lideró el mix español con el 29%, mientras que en Portugal la producción hidráulica y eólica registraron índices de productibilidad superiores a la media histórica.",
+   "url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Portugal desbloquea una planta solar de autoconsumo de 20 MW para un fabricante de papel tisú",
+   "resumen": "El Gobierno portugués ha declarado de relevante interés público el proyecto fotovoltaico de la fabricante de papel tisú Renova junto a su centro logístico de Torres Novas, autorizando el uso no agrícola de suelo protegido. La instalación, valorada en 13,15 millones de euros, se ejecutará con mínima intervención del terreno para garantizar su reversibilidad tras 30 años de operación.",
+   "url": "https://www.pv-magazine.es/2026/12/09/portugal-desbloquea-una-planta-solar-de-autoconsumo-de-20-mw-para-un-fabricante-de-papel-tisu/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Zaragoza licita la instalación fotovoltaica de 3,33 MWp sobre las cubiertas de 53 edificios municipales",
+   "resumen": "El Gobierno de Zaragoza ha aprobado sacar a licitaciónp el contrato mixto de suministro energético y concesión demanial para la ocupación de las cubiertas de 31 colegios municipales, que suman un total de 53 edificios. El contrato cuenta con un presupuesto base de licitación de 6.414.720 euros sin IVA para un periodo de 15 años y no requiere inversión inicial por parte del Consistorio.",
+   "url": "https://www.pv-magazine.es/2026/12/09/zaragoza-licita-la-instalacion-fotovoltaica-de-333-mwp-sobre-las-cubiertas-de-53-edificios-municipales/",
+   "fecha": "2026-12-09"
+  }
+ ]
+}
