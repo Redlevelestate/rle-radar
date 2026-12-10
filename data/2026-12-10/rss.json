@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-12-10",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (10)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (9)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Grupo ST ficha a Patricio Ortiz para impulsar su negocio en el sector agroalimentario",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La compañía incorpora a un profesional con amplia experiencia internacional en gestión agrícola, inversión y finanzas institucionales. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/grupo-st-ficha-patricio-ortiz-sector-agroalimentario/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Neinor Homes inicia la entrega de 459 viviendas en la Costa del Sol tras invertir 126 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La promotora avanza en cuatro proyectos residenciales en Estepona y Casares, destinados principalmente al mercado de segunda residencia. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/neinor-homes-459-viviendas-costa-del-sol-126-mill/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "OHLA vende su negocio en República Checa a Vinci Construction por 295 millones para reducir deuda",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Permitirá cancelar entre el 50% y el 60% de la deuda financiera y favorecerá la concentración de recursos en otras áreas con más rentabilidad. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/ohla-vende-negocio-republica-checa-295-millones/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El Ayuntamiento de Madrid saca a concurso 12 parcelas en diez distritos que suman 7.989 m² y permitirían construir 240 viviendas de régimen libre en la ciudad. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Es",
+   "url": "https://brainsre.news/madrid-saca-a-concurso-12-parcelas-240-viviendas/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El ICO entra por primera vez en una socimi para impulsar la construcción de 2.500 viviendas de alquiler asequible",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Participará en Trajano II Affordable Housing junto a Deutsche AM y grandes patrimonios privados, en un proyecto que movilizará 750 millones. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/ico-socimi-construccion-2500-viviendas-alquiler/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El príncipe saudí Alwaleed bin Talal vende parte de su participación en Four Seasons a Bill Gates",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La venta, cerrada en 426 millones de euros, se produce en un momento de incertidumbre económica en Arabia Saudí por los ataques hutíes. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/alwaleed-bin-talal-vende-four-seasons-bill-gates/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Clikalia prepara un segundo fondo de 250 millones para invertir en residencias de mayores",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La compañía lanzará en 2027 Sophia Care II, un nuevo vehículo de inversión destinado a adquirir y reformar inmuebles para uso asistencial. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/clikalia-fondo-250-millones-residencias-mayores/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Bankinter Investment refinancia por 235 millones sus residencias de estudiantes y suma dos nuevos complejos",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La gestora firma una nueva financiación con ING, BBVA y Abanca y amplía su plataforma con 638 camas adicionales en Valencia y Pamplona. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/bankinter-investment-refinancia-235-mill-residencias/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Donapea (Pamplona): viviendas, fases y plazos (2026)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Donapea, el nuevo barrio del sur de Pamplona: unas 5.000 viviendas, la mitad protegidas, para 13.000-15.000 vecinos. Tramitación, plan parcial y plazos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate Ne",
+   "url": "https://brainsre.news/donapea-pamplona/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Adelfas (Retiro): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Adelfas, en Retiro, cuesta de media unos 642.000 euros y alquilarlo, unos 1.735 euros al mes. Precios, evolución y cómo es vivir entre Pacífico y la M-30. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains R",
+   "url": "https://brainsre.news/vivir-barrio-adelfas-madrid/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Anuncios de almacenamiento: FRV, X-Elio y R.Power",
+   "resumen": "Tres operaciones anunciadas en Australia, Estados Unidos y Polonia incorporan nuevos proyectos de almacenamiento en baterías asociados a contratos de largo plazo, PPAs y acuerdos de gestión energética.",
+   "url": "https://www.pv-magazine.es/2026/12/10/anuncios-de-almacenamiento-frv-x-elio-y-r-power/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La UE reduce a 500 millones el presupuesto de su nueva subasta de hidrógeno",
+   "resumen": "La Comisión Europea reduce a €500 millones la dotación de la cuarta subasta del Banco Europeo del Hidrógeno, frente a los €1.300 millones de la convocatoria anterior, para financiar nuevos proyectos de producción de hidrógeno mediante electrólisis. Estará abierta hasta el 18 de febrero.",
+   "url": "https://www.pv-magazine.es/2026/12/10/la-ue-reduce-a-500-millones-el-presupuesto-de-su-nueva-subasta-de-hidrogeno/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Alcampo incorpora 725 kWp de autoconsumo fotovoltaico en su hipermercado de Oiartzun",
+   "resumen": "La instalación sobre marquesina, la primera de Alcampo en el País Vasco, ha sido ejecutada por Helexia y producirá 725 MWh anuales, equivalentes aproximadamente al 28 % de la demanda eléctrica del establecimiento, según las estimaciones de la empresa.",
+   "url": "https://www.pv-magazine.es/2026/12/10/alcampo-incorpora-725-kwp-de-autoconsumo-fotovoltaico-en-su-hipermercado-de-oiartzun/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Bruselas prepara nuevas medidas para reducir la dependencia europea de los inversores solares y BESS",
+   "resumen": "Bruselas plantea nuevas medidas para reducir la dependencia europea de proveedores de alto riesgo en tecnologías como los inversores solares y BESS, combinando restricciones a la financiación, agregación de demanda, posibles medidas comerciales y criterios de origen europeo.",
+   "url": "https://www.pv-magazine.es/2026/12/10/bruselas-prepara-nuevas-medidas-para-reducir-la-dependencia-europea-de-los-inversores-solares-y-bess/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Europa da luz verde a la alianza de Ignis y Acciona para un centro de datos con fotovoltaica en Segovia",
+   "resumen": "Además de esta alianza con Acciona en España, Ignis y Enap estudian un suministro híbrido eólico-gas para centros de datos en Magallanes (Chile).",
+   "url": "https://www.pv-magazine.es/2026/12/10/bruselas-da-luz-verde-a-la-alianza-de-ignis-y-acciona-para-un-centro-de-datos-con-fotovoltaica-en-segovia/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Rystad prevé 159 GW de nuevas baterías y 462 GW solares en 2027",
+   "resumen": "Rystad Energy prevé un año récord para la eólica marina en Europa y un fuerte crecimiento del almacenamiento en baterías, que contribuirá a transformar la formación de precios eléctricos y sustituir progresivamente la tradicional “curva de pato”.",
+   "url": "https://www.pv-magazine.es/2026/12/10/rystad-preve-159-gw-de-nuevas-baterias-y-462-gw-solares-en-2027/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Una planta fotovoltaica de 3 MW abastece una embotelladora mediante autoconsumo de proximidad en Requena",
+   "resumen": "La Generalitat Valenciana ha anunciado el primer acuerdo de autoconsumo industrial de proximidad de la comunidad suscrito entre NRG Investment y la empresa de agua mineral San Benedetto para el suministro de 6.000 MWh anuales.",
+   "url": "https://www.pv-magazine.es/2026/12/10/una-planta-fotovoltaica-de-3-mw-abastece-una-embotelladora-mediante-autoconsumo-de-proximidad-en-requena/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Corvera de Asturias licita la instalación de cuatro sistemas fotovoltaicos de autoconsumo en edificios municipales",
+   "resumen": "Corvera de Asturias ha publicado la licitación para la ejecución de 141 kW fotovoltaicos de autoconsumo en edificios municipales. El contrato cuenta con un presupuesto total de licitación de 257.413 euros y un plazo de ejecución de dos meses.",
+   "url": "https://www.pv-magazine.es/2026/12/10/corvera-de-asturias-licita-la-instalacion-de-cuatro-sistemas-fotovoltaicas-de-autoconsumo-en-edificios-municipales/",
+   "fecha": "2026-12-10"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Portugal eleva al 49% su objetivo renovable para 2030",
+   "resumen": "Portugal fija un objetivo del 49% de energías renovables sobre el consumo final bruto de energía en 2030, con cuotas específicas del 29% en transporte, el 42% de hidrógeno renovable en la industria y un objetivo indicativo del 75% de renovables en edificios.",
+   "url": "https://www.pv-magazine.es/2026/12/10/portugal-eleva-al-49-su-objetivo-renovable-para-2030/",
+   "fecha": "2026-12-10"
+  }
+ ]
+}
