@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-16",
+ "estado": "ok",
+ "anuncios": 2,
+ "filas": [
+  {
+   "fecha": "2026-12-16",
+   "id_boe": "BOE-B-2026-41163",
+   "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Servicio para la coordinación de seguridad y salud, la dirección, ejecución y el apoyo a la dirección de obra para el proyecto básico y de ejecución de nueva instalación para el almacenamiento y distribución de combustible gas-oil f-76 A. Expediente: 2025/AR40U/00004822E.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Almacenamiento/BESS",
+   "potencia": "",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41163",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-16",
+   "id_boe": "BOE-B-2026-41195",
+   "titulo": "Anuncio de formalización de contratos de: Dirección General del Instituto Geográfico Nacional. Objeto: Actualización de dos máseres de hidrógeno del IGN en las estaciones RAEGE de Yebes (Guadalajara) y Santa María (Azores). Expediente: 2026-1718050.",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Hidrógeno",
+   "potencia": "",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41195",
+   "clave": ""
+  }
+ ]
+}

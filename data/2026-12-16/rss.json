@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-12-16",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (10)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (9)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Montepino vende a PGIM tres activos logísticos de última milla en Barcelona y Madrid",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación incluye tres plataformas de distribución ubicadas en Castellbisbal y San Fernando de Henares, que suman 48.300 metros cuadrados. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/montepino-vende-activos-logisticos-barcelona-madrid/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La Llave de Oro compra a Colonial un edificio de oficinas en Barcelona",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación permite al grupo ampliar su cartera de edificios de oficinas en alquiler, y Colonial continúa con su estrategia de venta de activos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/llave-oro-compra-colonial-edificio-oficina-barcelona/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Gavari vende a Invesco y Amro Partners su primera residencia de estudiantes en Portugal",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Se trata de un proyecto de 394 camas en Monte de Caparica, en Lisboa (Portugal), y su apertura está prevista para el curso 2027/2028. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/gavari-vende-invesco-amro-residencia-estudiantes/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Freo Group y Urbanitae compran un edificio de oficinas en el Eixample de Barcelona",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación, la segunda que realizan conjuntamente ambas firmas, contempla la adquisición del inmueble de la calle Aragó y su rehabilitación. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/freo-urbanitae-compran-edificio-oficinas-barcelona/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Los resorts y los hoteles de lujo impulsan la inversión hotelera en Iberia",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Los establecimientos de alta gama alcanzan máximos históricos de inversión y lideran el crecimiento de la rentabilidad, según un informe de CBRE. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/resorts-hoteles-lujo-impulsan-inversion-hotelera/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La compraventa de viviendas cae en octubre un 22,4% interanual, su mayor descenso en más de tres años",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Es la mayor caída desde septiembre de 2023 y el segundo mes seguido de descensos de dos dígitos, con bajadas en todas las comunidades, según el INE. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/compraventa-viviendas-octubre-2026-ine/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La Estación de Getafe proyecta un nuevo espacio urbano con 700 viviendas y amplias zonas verdes",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El desarrollo urbanístico impulsado por Metrovacesa ha sido seleccionado como uno de los cinco proyectos piloto de Madrid2050. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/estacion-getafe-espacio-urbano-700-viviendas/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Lista (Salamanca): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Lista, en Salamanca, cuesta de media unos 1,45 millones de euros y alquilarlo, unos 2.709 euros al mes. Precios, evolución y cómo es vivir entre Príncipe de Vergara y Francisco Silvela. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobil",
+   "url": "https://brainsre.news/vivir-barrio-lista-madrid/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "NH Collection desembarca en la Región de Murcia con un nuevo resort que une golf, gastronomía y bienestar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El NH Collection Murcia Santa Elena Golf Resort abre sus puertas en Fuente Álamo con 154 habitaciones y suites, tres restaurantes y un spa. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/nh-collection-desembarca-region-murcia-nuevo-resort/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La Generalitat catalana convoca un nuevo concurso de solares agrupados para construir 1.341 viviendas públicas",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El proceso reúne 28 terrenos repartidos en cuatro grandes zonas territoriales y establece el 2 de abril de 2027 como tope para presentar ofertas. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/generalitat-catalana-concurso-solares-1341-viviendas/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Aurys desarrolla un vidrio solar de 3,2 mm resistente a impactos de granizo de hasta 5 cm",
+   "resumen": "Aurys ha desarrollado OStorm Resist Solar, un vidrio fotovoltaico de 3,2 mm diseñado para resistir granizo de hasta 55 mm y fabricado sin antimonio. El vidrio se fabrica en Francia y está pendiente de patente.",
+   "url": "https://www.pv-magazine.es/2026/12/16/21341/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La aduana alemana detiene la importación de un cargamento de inversores fotovoltaicos",
+   "resumen": "La oficina principal de aduanas de Bielefeld ha informado de que la oficina aduanera de Arnsberg detuvo un cargamento valorado en 500.000 euros por la falta de declaraciones de conformidad y de instrucciones de uso en alemán. El fabricante, Sigenergy, asegura que dispone de la documentación en formato electrónico.",
+   "url": "https://www.pv-magazine.es/2026/12/16/la-aduana-alemana-detiene-la-importacion-de-un-cargamento-de-inversores-fotovoltaicos/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "O Salnés pone en servicio una electrolinera de 2,48 MW en la Autopista del Atlántico",
+   "resumen": "La instalación puesta en marcha por Plenitude cuenta con 12 puntos de recarga, ocho de ellos ultrarrápidos de hasta 300 kW. El corredor atlántico cuenta con una inversión de 7,6 millones de euros y permitirá disponer de puntos de recarga cada 36 kilómetros de media a lo largo de los 220 kilómetros de la autopista.",
+   "url": "https://www.pv-magazine.es/2026/12/16/o-salnes-pone-en-servicio-una-electrolinera-de-248-mw-en-la-autopista-del-atlantico/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El sector energético europeo pide flexibilizar la contratación pública para acelerar las inversiones en redes",
+   "resumen": "La propuesta europea de Public Procurement Act busca simplificar y digitalizar la contratación pública, reforzar los criterios de calidad, innovación y seguridad y favorecer a proveedores europeos. Los operadores energéticos reclaman mayor flexibilidad para contratos de larga duración y equipos críticos, ante el riesgo de que nuevas exigencias administrativas ralenticen las inversiones necesarias ",
+   "url": "https://www.pv-magazine.es/2026/12/16/el-sector-energetico-europeo-pide-flexibilizar-la-contratacion-publica-para-acelerar-las-inversiones-en-redes/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Madrid da vía autonómica a los grandes centros de datos mientras Talavera se rebela contra las trabas estatales a Meta",
+   "resumen": "Titular: Madrid facilita la implantación de centros de datos mientras Talavera reclama menos trabas para Meta Excerpt: La nueva Ley del Suelo de Madrid permite a empresas promover proyectos de alcance regional para centros de datos y desplaza parte de la tramitación al ámbito autonómico cuando existe impacto supramunicipal. En Talavera, el Ayuntamiento se opone al nuevo marco estatal por considera",
+   "url": "https://www.pv-magazine.es/2026/12/16/madrid-da-via-autonomica-a-los-grandes-centros-de-datos-mientras-talavera-se-rebela-contra-las-trabas-estatales-a-meta/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La fotovoltaica bifacial vertical mejora un 9,6% la adaptación a la demanda eléctrica",
+   "resumen": "Investigadores finlandeses han determinado que los sistemas fotovoltaicos bifaciales verticales con orientación este-oeste pueden mejorar un 9,6% la correspondencia entre generación y demanda eléctrica respecto a las instalaciones fotovoltaicas monofaciales convencionales orientadas al sur. La configuración vertical también podría incrementar los ingresos por venta de electricidad un 11,8% en Alem",
+   "url": "https://www.pv-magazine.es/2026/12/16/la-fotovoltaica-bifacial-vertical-mejora-un-96-la-adaptacion-a-la-demanda-electrica/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El Gobierno autoriza un contrato de 50 millones para un centro de datos de Defensa en Jaén",
+   "resumen": "El Consejo de Ministros ha autorizado la celebración del contrato para dotar al Centro de Inteligencia Artificial del Centro Tecnológico de Desarrollo y Experimentación (CETEDEX), en Jaén, de un centro de procesamiento de datos propio. El contrato tiene un valor estimado de 50 millones de euros y comprende su diseño, suministro e instalación.",
+   "url": "https://www.pv-magazine.es/2026/12/16/el-gobierno-autoriza-un-contrato-de-50-millones-para-un-centro-de-datos-de-defensa-en-jaen/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El Ferrocarril Metropolità de Barcelona licita el mantenimiento de 3 MW de instalaciones fotovoltaicas",
+   "resumen": "El contrato, dividido en dos lotes, abarca el mantenimiento preventivo, correctivo y predictivo de siete instalaciones fotovoltaicas, con una potencia conjunta de 3.026 kWp.",
+   "url": "https://www.pv-magazine.es/2026/12/16/el-ferrocarril-metropolita-de-barcelona-licita-el-mantenimiento-de-3-mw-de-instalaciones-fotovoltaicas/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "150 kWp fotovoltaicos y 224 kWh de baterías para operar una explotación ganadera aislada en Toledo",
+   "resumen": "Mayoral Energías ha desarrollado en Toledo una instalación aislada con generación fotovoltaica y 224 kWh de almacenamiento para reducir el uso de grupos electrógenos diésel en una explotación ganadera. El sistema, puesto en marcha en julio de 2026, combina equipos DMEGC y GoodWe y cuenta con el acompañamiento técnico de Suministros Orduña durante su desarrollo, configuración y puesta en marcha.",
+   "url": "https://www.pv-magazine.es/2026/12/15/150-kwp-fotovoltaicos-y-224-kwh-de-baterias-para-operar-una-explotacion-ganadera-aislada-en-toledo/",
+   "fecha": "2026-12-15"
+  }
+ ]
+}
