@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-17",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (9)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (9)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Atom Hoteles vende el AC Sevilla Fórum por 13,5 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Atom Hoteles ha cerrado la venta del AC Sevilla Fórum por 13,5 millones de euros, una operación que le ha permitido obtener un beneficio de 7,9 millones y reunir parte&#8230; Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \"",
+   "url": "https://brainsre.news/atom-hoteles-vende-ac-sevilla-forum-13-5-millones/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Un grupo de inversores de Andbank compra a Goodman por 50 millones una nave alquilada a Amazon en Valencia",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación, efectuada en Paterna, está liderada por el banquero privado Paul Gomero y en ella participan alrededor de 15 grandes patrimonios. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inversores-andbank-compran-goodman-nave-amazon-50-m/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Argis Living eleva a 120 viviendas su oferta en Tetuán (Madrid) con su séptima promoción",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La plataforma de promoción de Argis incorpora 25 viviendas en la calle Pando a sus líneas Urban Viana y Urban Nature, con precios desde 373.000 euros. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/argis-living-tetuan-siete-promociones-120-viviendas/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Reental impulsa su expansión hotelera en Estados Unidos con un Marriott en Florida",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La fintech española destinará hasta tres millones de dólares a un proyecto de inversión inmobiliaria tokenizada en el Aloft Tallahassee Downtown. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/reental-expansion-hotelera-eeuu-marriott-florida/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El grupo mexicano Inmobico adquiere el centro comercial Màgic Badalona (Barcelona)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La compañía incorpora a su cartera su primer activo en Cataluña, un espacio de 115.000 metros cuadrados que cuenta con 55 establecimientos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inmobico-adquiere-centro-comercial-magic-badalona/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Neinor Homes comienza la entrega de 240 viviendas en dos torres de 16 plantas en Madrid",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La promoción Neinor Panoramic Homes, situada en el barrio de Peñagrande, es el primer proyecto que la compañía desarrolla junto a AXA IM Alts. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/neinor-homes-entrega-240-viviendas-dos-torres-madrid/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Vivir en Castellana (Salamanca): cuánto cuesta comprar o alquilar",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Un piso en Castellana, en Salamanca, cuesta de media unos 2,63 millones de euros y alquilarlo, unos 3.520 euros al mes. Precios, evolución y cómo es vivir entre Serrano, el Lázaro Galdiano y la Fundación Juan March. Artículo publicado originalmente en Brains Real Estate News",
+   "url": "https://brainsre.news/vivir-barrio-castellana-madrid/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Checkin Hotel Group unificará dos hoteles de Calella (Barcelona) para crear un establecimiento de 4 estrellas",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El futuro DWO Calella Mar abrirá en 2027 con 254 habitaciones frente al Mediterráneo, tres piscinas exteriores y una terraza panorámica. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/checkin-hotel-group-creara-hotel-4-estrellas-calella/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Atland IM adquiere la participación de Frey en el parque comercial El Golf de Talavera de la Reina (Toledo)",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La gestora francesa se hace con una parte del complejo comercial de 24.000 metros cuadrados, hasta ahora propiedad de la familia Frey. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/atland-im-adquiere-parque-comercial-golf-talavera/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Cataluña autoriza dos plantas fotovoltaicas en Reus por 9,25 MW con financiación participativa ciudadana",
+   "resumen": "La Generalitat ha otorgado la autorización administrativa previa y de construcción a las instalaciones PSFV Pipe, de 5 MW, y PSFV Reus, de 4,25 MW, promovidas por filiales de Urbasolar España en Tarragona. Ambos proyectos forman parte de un clúster de 19,25 MW y canalizan el 20 % de inversión local obligatoria a través de Fundeen.",
+   "url": "https://www.pv-magazine.es/2026/12/17/cataluna-autoriza-dos-plantas-fotovoltaicas-en-reus-por-925-mw-con-financiacion-participativa-ciudadana/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Statkraft aprueba Pauna: 400 MW y 1.600 MWh de almacenamiento junto a 116 MW fotovoltaicos en Chile",
+   "resumen": "Statkraft ha aprobado una inversión de 300 millones de dólares para construir Pauna, en la Región de Antofagasta El proyecto combinará 116 MW fotovoltaicos con un BESS de 400 MW y 1.600 MWh, con entrada en operación prevista en 2029.",
+   "url": "https://www.pv-magazine.es/2026/12/17/statkraft-aprueba-pauna-400-mw-y-1-600-mwh-de-almacenamiento-junto-a-116-mw-fotovoltaicos-en-chile/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "GWM estrena su batería híbrida sólido-líquida de 900 V y 6C: 260 km de autonomía en 5 minutos",
+   "resumen": "GWM llevará a los primeros eléctricos de WEY su batería híbrida sólido-líquida Dragon Scale Armour, con arquitectura de 900 V, carga de hasta 6C y una capacidad declarada para recuperar hasta 260 km de autonomía en cinco minutos. El sistema incorpora celdas con electrolito sólido, refrigeración específica y una vida útil de hasta 3.000 ciclos.",
+   "url": "https://www.pv-magazine.es/2026/12/17/gwm-estrena-su-bateria-hibrida-solido-liquida-de-900-v-y-6c-260-km-de-autonomia-en-5-minutos/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "EnBW construirá un BESS de 535 MW / 2,7 GWh en el emplazamiento de una antigua central nuclear en Alemania",
+   "resumen": "EnBW ha dado luz verde a la construcción de un sistema de almacenamiento en baterías de 535 MW y 2,7 GWh al norte de Stuttgart. La puesta en operación está prevista para 2029 y el proyecto se financiará mediante los ingresos obtenidos en el mercado eléctrico.",
+   "url": "https://www.pv-magazine.es/2026/12/17/enbw-construira-un-bess-de-535-mw-27-gwh-en-el-emplazamiento-de-una-antigua-central-nuclear-en-alemania/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La instalación del día: 491 m² de vidrio fotovoltaico semitransparente en un edificio histórico de Toledo",
+   "resumen": "La nueva instalación del Edificio del Nuncio Nuevo cuenta con 16,64 kWp y una transmisión de luz visible del 16,3 %. El fabricante Onyx Solar explicó a pv magazine que el principal reto ha sido equilibrar generación eléctrica y entrada de luz natural, adaptando la transparencia nominal del vidrio al 20 % y su potencia específica a 34 Wp/m², además de ajustar dos formatos de módulo a la estructura ",
+   "url": "https://www.pv-magazine.es/2026/12/17/la-instalacion-del-dia-491-m%c2%b2-de-vidrio-fotovoltaico-semitransparente-en-un-edificio-historico-de-toledo/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "El Puerto de Huelva licita una instalación fotovoltaica con baterías de 41 kWp y 80 kWh para el edificio EstiHuelva",
+   "resumen": "La Autoridad Portuaria de Huelva destina 163.938,75 euros a desplegar una instalación fotovoltaica con almacenamiento en su edificio EstiHuelva, con un plazo de ejecución de seis meses. El diseño integra 70 módulos tipo N orientados a dos aguas sobre estructura lastrada y dos inversores híbridos de 15 kW capaces de operar en modo isla.",
+   "url": "https://www.pv-magazine.es/2026/12/17/el-puerto-de-huelva-licita-una-instalacion-fotovoltaica-con-baterias-de-41-kwp-y-80-kwh-para-el-edificio-estihuelva/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Aurys desarrolla un vidrio solar de 3,2 mm resistente a impactos de granizo de hasta 5 cm",
+   "resumen": "Aurys ha desarrollado OStorm Resist Solar, un vidrio fotovoltaico de 3,2 mm diseñado para resistir granizo de hasta 55 mm y fabricado sin antimonio. El vidrio se fabrica en Francia y está pendiente de patente.",
+   "url": "https://www.pv-magazine.es/2026/12/16/21341/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La aduana alemana detiene la importación de un cargamento de inversores fotovoltaicos",
+   "resumen": "La oficina principal de aduanas de Bielefeld ha informado de que la oficina aduanera de Arnsberg detuvo un cargamento valorado en 500.000 euros por la falta de declaraciones de conformidad y de instrucciones de uso en alemán. El fabricante, Sigenergy, asegura que dispone de la documentación en formato electrónico.",
+   "url": "https://www.pv-magazine.es/2026/12/16/la-aduana-alemana-detiene-la-importacion-de-un-cargamento-de-inversores-fotovoltaicos/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "O Salnés pone en servicio una electrolinera de 2,48 MW en la Autopista del Atlántico",
+   "resumen": "La instalación puesta en marcha por Plenitude cuenta con 12 puntos de recarga, ocho de ellos ultrarrápidos de hasta 300 kW. El corredor atlántico cuenta con una inversión de 7,6 millones de euros y permitirá disponer de puntos de recarga cada 36 kilómetros de media a lo largo de los 220 kilómetros de la autopista.",
+   "url": "https://www.pv-magazine.es/2026/12/16/o-salnes-pone-en-servicio-una-electrolinera-de-248-mw-en-la-autopista-del-atlantico/",
+   "fecha": "2026-12-16"
+  }
+ ]
+}
