@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-18",
+ "feeds": {
+  "Brainsre (inmobiliario)": "ok (7)",
+  "EjePrime (inmobiliario)": "ERROR HTTPError",
+  "Interempresas Logística": "ERROR ParseError",
+  "Cadena de Suministro": "ERROR URLError",
+  "pv magazine España": "ok (9)",
+  "Energías Renovables": "ERROR ParseError",
+  "elEconomista Inmobiliario": "ERROR HTTPError",
+  "Expansión Inmobiliario": "ok (0)",
+  "Cinco Días Compañías": "ERROR HTTPError"
+ },
+ "items": [
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Antonio Calero compra por 50 millones el edificio de Hacienda en Valencia para convertirlo en un hotel",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El empresario valenciano invertirá 75 millones en transformar el inmueble de la plaza del Ayuntamiento en un alojamiento de cinco estrellas. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/antonio-calero-compra-edificio-valencia-hacer-hotel/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "InmoCaixa adquiere las Torres Sarrià de Barcelona por 121 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La filial inmobiliaria de CriteriaCaixa incorpora a su cartera un complejo de oficinas de 13.000 m2, hasta ahora propiedad de Deka Immobilien. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inmocaixa-adquiere-torres-sarria-barcelona-121-mill/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "La inversión inmobiliaria en España crecerá casi un 20% en 2026, hasta rebasar los 18.500 millones, según JLL",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El mercado alcanzará una cifra récord gracias al impulso del residencial en alquiler, y al crecimiento de sectores como el hotelero y el logístico. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inversion-inmobiliaria-espana-crecera-20-2026-jll/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "El inmobiliario español cerrará 2026 con 19.118 millones de inversión y todos los segmentos al alza",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News Las consultoras de ACI estiman que el 'living', con 6.215 millones, y los hoteles, con 4.300, lideran un año en el que crecen todos los segmentos. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/inversion-inmobiliaria-2026-aci-19000-millones/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "HLRE Socimi acuerda la venta del centro comercial Albacenter (Albacete) a Carmila por 78 millones",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La operación se enmarca en la estrategia de rotación selectiva de activos de HLRE Socimi y afecta a este espacio comercial de Albacete. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/hlre-venta-centro-comercial-albacenter-carmila-78-m/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Grupotel adquiere el hotel SBH Fuerteventura Playa y prepara una reforma integral del complejo",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News La cadena hotelera mallorquina incorpora a su cartera un establecimiento de cuatro estrellas y 304 habitaciones en primera línea de Costa Calma. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/grupotel-adquiere-hotel-sbh-fuerteventura-playa/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Brainsre (inmobiliario)",
+   "titulo": "Qué hacer con el Gordo de Navidad: ¿pagar la hipoteca, comprar una vivienda o invertir?",
+   "resumen": "Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News El primer premio de la Lotería de Navidad deja 328.000 euros netos por décimo después de que Hacienda retenga 72.000 euros. Artículo publicado originalmente en Brains Real Estate News - Noticias Inmobiliarias y de Vivienda \">Brains Real Estate News",
+   "url": "https://brainsre.news/que-hacer-gordo-navidad-hipoteca-casa-invertir/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Una instalación agrivoltaica de 10,4 kWp registra un incremento del 2,2 % en la producción de un viñedo en Almería",
+   "resumen": "El proyecto piloto de Cortijo El Cura Eco-Bodega, formado por 18 módulos bifaciales elevados a tres metros sobre un viñedo de Merlot en Laujar de Andarax, registró un incremento del 2,2 % en la producción de uva respecto a una zona de control sin sombra. El estudio también constató cambios en el microclima, con una mayor retención de humedad en el suelo, y en la composición de las uvas, que presen",
+   "url": "https://www.pv-magazine.es/2026/12/18/una-instalacion-agrivoltaica-de-104-kwp-registra-un-22-la-produccion-en-un-vinedo-de-almeria/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "37 ofertas de empleo en fotovoltaica y almacenamiento activas en España",
+   "resumen": "De las obras solares de Teruel a los proyectos de baterías de Sevilla y Madrid, la selección de esta semana reúne perfiles de ingeniería, instalación, mantenimiento, dirección de proyectos, ventas y compras.",
+   "url": "https://www.pv-magazine.es/2026/12/18/37-ofertas-de-empleo-en-fotovoltaica-y-almacenamiento-activas-en-espana/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Un sistema BESS de 2,15 MWh gestiona 26 puntos de recarga sin ampliar la potencia contratada",
+   "resumen": "El sistema, ejecutado por Sice Renovables en el Moya Hotel Restaurante de Honrubia, integra diez baterías Huawei LUNA2000-215-2S10 de 215 kWh y permite gestionar la demanda de 26 puntos de recarga, incluidos dos cargadores de 400 kW para camiones.",
+   "url": "https://www.pv-magazine.es/2026/12/18/un-sistema-bess-de-215-mwh-gestiona-26-puntos-de-recarga-sin-ampliar-la-potencia-contratada/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Un hotel de Cuenca instala 2,15 MWh de baterías con carga desde la red para alimentar 26 puntos de recarga",
+   "resumen": "Sumsol ha puesto en servicio diez baterías Huawei de 215 kWh en el Moya Hotel Restaurante, en Honrubia (Cuenca). El sistema, que no está conectado a la planta fotovoltaica del establecimiento, permitiría atender la demanda de 26 puntos de recarga para vehículos eléctricos sin aumentar la potencia contratada ni modificar el centro de transformación.",
+   "url": "https://www.pv-magazine.es/2026/12/18/un-hotel-de-cuenca-instala-215-mwh-de-baterias-con-carga-desde-la-red-para-alimentar-26-puntos-de-recarga/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "La capacidad de acceso cae un 33,1% y el 86,9% de las subestaciones ya están saturadas",
+   "resumen": "La red eléctrica española dispone de 6.777,6 MW para nueva demanda, 341 MW menos que en septiembre. El 95,1% de las 6.134 subestaciones analizadas tiene menos de 5 MW disponibles y el 86,9% carece de capacidad firme para nuevos proyectos.",
+   "url": "https://www.pv-magazine.es/2026/12/18/la-capacidad-de-acceso-cae-un-331-y-el-869-de-las-subestaciones-ya-estan-saturadas/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Bruselas flexibiliza las ayudas de Estado para acelerar las inversiones industriales",
+   "resumen": "El nuevo GBER, aplicable desde enero de 2027, amplía los umbrales de ayuda y simplifica los procedimientos para financiar inversiones en innovación, energía, descarbonización, digitalización y desarrollo regional sin notificación previa a Bruselas.",
+   "url": "https://www.pv-magazine.es/2026/12/18/bruselas-flexibiliza-las-ayudas-de-estado-para-acelerar-las-inversiones-industriales/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Ocho licitaciones municipales movilizan cerca de 499.000 euros en nuevos proyectos fotovoltaicos",
+   "resumen": "Los contratos incluyen una planta agrovoltaica de 99,9 kWp para autoconsumo colectivo en Jaén, instalaciones solares en edificios públicos y polideportivos, mantenimiento de plantas existentes y cargadores de bicicletas alimentados con energía fotovoltaica.",
+   "url": "https://www.pv-magazine.es/2026/12/18/ocho-licitaciones-municipales-movilizan-cerca-de-499-000-euros-en-nuevos-proyectos-fotovoltaicos/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Canarias tramita 736 MW renovables y 2.000 MWh de almacenamiento",
+   "resumen": "El estudio Canarias: renovables y almacenamiento en tramitación 2026, que Sondeva Renovables ha compartido con pv magazine contabiliza 135 proyectos en tramitación, con 736 MW de potencia y 2.000 MWh de almacenamiento. El 57% de la potencia corresponde a baterías independientes y ninguna de ellas cuenta todavía con autorización publicada.",
+   "url": "https://www.pv-magazine.es/2026/12/17/canarias-tramita-736-mw-renovables-y-2-000-mwh-de-almacenamiento/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "medio": "pv magazine España",
+   "titulo": "Cataluña autoriza dos plantas fotovoltaicas en Reus por 9,25 MW con financiación participativa ciudadana",
+   "resumen": "La Generalitat ha otorgado la autorización administrativa previa y de construcción a las instalaciones PSFV Pipe, de 5 MW, y PSFV Reus, de 4,25 MW, promovidas por filiales de Urbasolar España en Tarragona. Ambos proyectos forman parte de un clúster de 19,25 MW y canalizan el 20 % de inversión local obligatoria a través de Fundeen.",
+   "url": "https://www.pv-magazine.es/2026/12/17/cataluna-autoriza-dos-plantas-fotovoltaicas-en-reus-por-925-mw-con-financiacion-participativa-ciudadana/",
+   "fecha": "2026-12-17"
+  }
+ ]
+}

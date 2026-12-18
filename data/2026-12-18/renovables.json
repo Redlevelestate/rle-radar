@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-18",
+ "estado": "ok",
+ "anuncios": 2,
+ "filas": [
+  {
+   "fecha": "2026-12-18",
+   "id_boe": "BOE-B-2026-41500",
+   "titulo": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Zaragoza por el que se somete a información pública la solicitud de Declaración de Impacto Ambiental y Autorización Administrativa Previa del proyecto PFot-ALM-084-EOL Hibridación Eólica Los Belos, de 34 MW de potencia instalada, para su hibridación con el parque fotovoltaico existente Los Belos, de 41,6 MWins y un módulo de almacenamiento por baterías de 26,74 MWins, y su infraestructura de evacuación, en el término mun",
+   "promotor": "",
+   "otros_promotores": "",
+   "tecnologia": "Fotovoltaica, Eólica, Almacenamiento/BESS",
+   "potencia": "34 MW",
+   "provincia": "Zaragoza",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41500",
+   "clave": ""
+  },
+  {
+   "fecha": "2026-12-18",
+   "id_boe": "BOE-B-2026-41542",
+   "titulo": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya en Tarragona, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto de la planta de almacenamiento denominada La Selva de 4,990 MW en el término municipal de La Selva del Camp, en la comarca del Baix Camp, y de las infraestructuras de evacuación correspondientes con una línea soterrada de 25 kV, también en el térmi",
+   "promotor": "Abda Energia, SL",
+   "otros_promotores": "",
+   "tecnologia": "Almacenamiento/BESS",
+   "potencia": "4,990 MW",
+   "provincia": "",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41542",
+   "clave": "ABDA ENERGIA"
+  }
+ ]
+}
